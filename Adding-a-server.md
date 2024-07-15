@@ -9,7 +9,7 @@ servers:
   - name: Server3
 ```
 
-### Server configuration
+## Server configuration
 
 Every server has 5 required configuration options and two optional. Here is the table of available configuration options:
 
