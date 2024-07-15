@@ -1,0 +1,1 @@
+Puck allows for ntfy notifications when checking for updates 
